@@ -1,0 +1,77 @@
+# ==========================================
+# AI Diary Backend - Git Ignore Configuration
+# ==========================================
+
+# --- Python Cache & Compiled Files ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# --- Virtual Environments ---
+venv/
+.venv/
+env/
+ENV/
+venv.bak/
+env.bak/
+
+# --- Environment Secrets (CRITICAL) ---
+.env
+.env.*
+!.env.example
+secrets.toml
+
+# --- Databases & Vector Databases ---
+# Local Chroma DB storage contains raw binary vector databases
+chroma_db/
+*.db
+*.sqlite3
+
+# --- User Uploads & Server-Generated Assets ---
+# These are dynamically created on server startup
+uploads/
+static/people_photos/
+static/audio/
+
+# --- Distribution & Build Artifacts ---
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# --- IDE & Text Editor Files ---
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.swo
+.project
+.pydevproject
+.settings/
+
+# --- OS-specific files ---
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
